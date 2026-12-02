@@ -1,0 +1,56 @@
+.education__header {
+  margin-bottom: clamp(2.5rem, 5vh, 4rem);
+}
+
+.education__eyebrow {
+  display: block;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.education__timeline {
+  border-top: 1px solid var(--border-dark);
+  padding-top: 3rem;
+}
+
+.education__node {
+  position: relative;
+  padding-left: clamp(1.75rem, 4vw, 3.25rem);
+  border-left: 1px solid var(--border-dark);
+}
+
+.education__dot {
+  position: absolute;
+  left: -5.5px;
+  top: 0.4rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--accent-red);
+}
+
+.education__card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding-bottom: 1rem;
+}
+
+.education__meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.education__degree {
+  font-size: clamp(1.75rem, 3.4vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+.education__institution {
+  font-size: clamp(1rem, 1.4vw, 1.18rem);
+  line-height: 1.65;
+  color: var(--text-secondary);
+}

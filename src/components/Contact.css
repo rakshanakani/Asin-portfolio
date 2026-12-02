@@ -1,0 +1,142 @@
+.contact__header {
+  margin-bottom: clamp(3rem, 6vh, 4.5rem);
+}
+
+.contact__eyebrow {
+  display: block;
+  color: var(--text-secondary);
+  margin-bottom: 1.25rem;
+}
+
+.contact__headline {
+  font-size: clamp(2.65rem, 7.6vw, 6.6rem);
+  font-weight: 700;
+  line-height: 0.92;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
+.contact__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: clamp(2.5rem, 6vw, 5rem);
+  padding-top: 3rem;
+  border-top: 1px solid var(--border-dark);
+}
+
+.contact__info {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact__info-block {
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--border-dark);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.contact__label {
+  color: var(--text-secondary);
+}
+
+.contact__val {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.contact__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  font-weight: 500;
+  word-break: break-word;
+  transition: color 0.25s ease;
+}
+
+.contact__link:hover {
+  color: var(--accent-red);
+}
+
+.contact__quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 2rem;
+}
+
+/* Form */
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.contact__field label {
+  color: var(--text-secondary);
+}
+
+.contact__field input,
+.contact__field textarea {
+  width: 100%;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border-dark);
+  padding: 0.75rem 0;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.25s ease;
+  resize: vertical;
+}
+
+.contact__field input::placeholder,
+.contact__field textarea::placeholder {
+  color: rgba(166, 166, 166, 0.45);
+}
+
+.contact__field input:focus,
+.contact__field textarea:focus {
+  border-bottom-color: var(--accent-red);
+}
+
+.contact__error {
+  font-size: 0.78rem;
+  color: var(--accent-red);
+}
+
+.contact__submit-row {
+  padding-top: 0.5rem;
+}
+
+.contact__status {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--border-dark);
+}
+
+.contact__status.is-error {
+  border-color: var(--accent-red);
+  color: var(--accent-red);
+}
+
+.contact__status.is-success {
+  border-color: rgba(255, 255, 255, 0.35);
+  color: var(--text-primary);
+}
+
+@media (max-width: 900px) {
+  .contact__grid {
+    grid-template-columns: 1fr;
+  }
+}

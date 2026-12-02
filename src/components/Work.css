@@ -1,0 +1,97 @@
+.work__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.work__eyebrow {
+  display: block;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.work__count {
+  font-size: clamp(1rem, 1.8vw, 1.35rem);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+}
+
+.work__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--border-dark);
+  margin-bottom: 1.5rem;
+}
+
+.work__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.75rem;
+}
+
+.work__filter-btn {
+  position: relative;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  padding-block: 0.4rem;
+  transition: color 0.25s ease;
+}
+
+.work__filter-btn:hover,
+.work__filter-btn.is-active {
+  color: var(--text-primary);
+}
+
+.work__filter-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1.5px;
+  background-color: var(--accent-red);
+}
+
+.work__view-toggle {
+  display: inline-flex;
+  border: 1px solid var(--border-dark);
+}
+
+.work__view-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.95rem;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.work__view-btn + .work__view-btn {
+  border-left: 1px solid var(--border-dark);
+}
+
+.work__view-btn.is-active {
+  background-color: var(--text-primary);
+  color: var(--text-dark);
+}
+
+.work__grid,
+.work__list {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
